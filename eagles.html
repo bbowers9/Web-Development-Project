@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eagles Page</title>
+    <link rel="stylesheet" href="../styles/project_styles.css">
+</head>
+<body class="background">
+
+    <!-- Top-left Navigation -->
+    <nav class="top-nav" id="top">
+        <a href="#" class="active">From Scratch Page</a>
+        <a href="realresume.html">Resume</a>
+        <a href="../Wordle/world_index.html">Wordle</a>
+    </nav>
+
+    <!-- Main Centered Content Container -->
+    <main class="container">
+        
+        <!-- Header / Hero Section -->
+        <header class="hero">
+            <img src="../Images/eagles_logo.jpeg" alt="Eagles Logo" class="logo">
+            <h1>Philadelphia Eagles</h1>
+            <p>
+                The Philadelphia Eagles are currently my favorite team in the National Football League. 
+                They have been a member of the NFL since 1933. In that time they have a win-loss record 
+                of 682-680-27, just over .500. They have won two Super Bowls in that time period: the first 
+                was in the 2017 season and the second was in the 2024 season.
+            </p>
+        </header>
+
+        <h2 class="section-title">Key Players in Championship Runs</h2>
+
+        <!-- Two-Column Layout for the Super Bowls -->
+        <ol class="superbowl-grid">
+            <li class="sb-card">
+                <h3>2017 Super Bowl</h3>
+                <ul>
+                    <li>Nick Foles</li>
+                    <li>Zach Ertz</li>
+                    <li>Alshon Jeffery</li>
+                    <li>Brandon Graham</li>
+                </ul>
+                <img src="../Images/superbowl_2017.jpeg" alt="Nick Foles Hoists Trophy" class="sb-photo">
+            </li>
+
+            <li class="sb-card">
+                <h3>2024 Super Bowl</h3>
+                <ul>
+                    <li>Jalen Hurts</li>
+                    <li>Saquon Barkley</li>
+                    <li>A.J. Brown</li>
+                    <li>DeVonta Smith</li>
+                    <li>Jalen Carter</li>
+                    <li>Cooper DeJean</li>
+                </ul>
+                <img src="../Images/the_dagger.jpeg" alt="DeVonta Smith Touchdown Reception" class="sb-photo">
+            </li>
+        </ol>
+        <!-- Super Bowl LIX Highlights Video Section -->
+        <section class="video-section">
+            <h2>Super Bowl LIX Highlights (2024 Season)</h2>
+            <div class="video-wrapper">
+                <iframe
+                    src="https://www.youtube.com/embed/-rOmWIERvzo"
+                    title="Kansas City Chiefs vs. Philadelphia Eagles | Super Bowl LIX Game Highlights"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p class="video-caption">
+                Official game highlights via <a href="https://youtu.be/-rOmWIERvzo" target="_blank" rel="noopener noreferrer">NFL on YouTube</a>.
+            </p>
+        </section>
+        <!-- Live Interactive Tableau Visualization -->
+        <section class="tableau-section">
+            <h2>Eagles Receiving Stats (Interactive)</h2>
+            <p>Hover over the bars or use the filters to explore receiver stats.</p>
+            <div class="tableau-wrapper">
+                <iframe
+                    src="https://public.tableau.com/views/EaglesReceivingStats/ReceiversStats?:embed=y&:showVizHome=no&:toolbar=yes"
+                    title="Philadelphia Eagles Receiving Stats - Tableau"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p class="tableau-caption">
+                Interactive visualization by Robert Lail via
+                <a href="https://public.tableau.com/app/profile/robert.lail/viz/EaglesReceivingStats/ReceiversStats" target="_blank" rel="noopener noreferrer">
+                    Tableau Public
+                </a>.
+            </p>
+        </section>
+
+        <footer class="bottom-nav">
+            <a href="#top">↑ Back To Top</a>
+        </footer>
+
+    </main>
+
+</body>
+</html>

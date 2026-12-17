@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Wordle Clone</title>
+    <link rel="stylesheet" href="Wordle_style.css">
+</head>
+<body>
+    <nav class="top-left-nav" aria-label="Main navigation">
+        <a href="../html/eagles.html">From Scratch Page</a>
+        <a href="../html/realresume.html">Resume</a>
+        <a href="world_index.html" class="active">Wordle</a>
+    </nav>
+
+    <header>
+        <h1>WORDLE+</h1>
+        <div class="stats">
+            <span>Streak: <strong id="streak">0</strong></span>
+            <button id="hint-btn">💡 Hint (1 left)</button>
+        </div>
+    </header>
+
+    <div id="message-container"></div>
+    <div id="board"></div>
+    <div id="keyboard"></div>
+
+    <button id="restart-btn" class="hidden">Play Again</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

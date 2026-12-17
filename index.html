@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bryson Bowers - Project Home</title>
+    <link rel="stylesheet" href="styles/project_styles.css">
+    <style>
+        body.home-page {
+            background-color: #e4e6e7;
+            color: #1e293b;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .home-card {
+            background-color: #ffffff;
+            border-top: 6px solid #004C54;
+            border-radius: 8px;
+            padding: 40px 35px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .home-card h1 {
+            color: #004C54;
+            margin: 0 0 10px;
+        }
+
+        .home-card p {
+            color: #475569;
+            margin-bottom: 25px;
+        }
+
+        .home-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .home-links a {
+            display: block;
+            padding: 12px 18px;
+            background-color: #004C54;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        .home-links a:hover {
+            background-color: #00383e;
+        }
+    </style>
+</head>
+<body class="home-page">
+
+    <main class="home-card">
+        <h1>Bryson Bowers</h1>
+        <p>Welcome to my web development project. Choose a page to explore:</p>
+        <nav class="home-links">
+            <a href="html/eagles.html">Philadelphia Eagles (From Scratch)</a>
+            <a href="html/realresume.html">Resume</a>
+            <a href="Wordle/world_index.html">Wordle Clone</a>
+        </nav>
+    </main>
+
+</body>
+</html>
